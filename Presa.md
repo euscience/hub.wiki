@@ -26,6 +26,18 @@
 
 * Opinia Buzau | https://opiniabuzau.ro/
 * Sansa News | https://sansanews.ro/
+* Stiri pe Surse Buzau | https://stiridinsursebuzau.ro/
+* Sansa Buzoiana
+* Stiri de Buzau 
+* Buzoienii
+* Reporter Buzoian
+* Adevarul Buzau
+* News Buzau
+* Sanatatea Buzoiana
+* Buzau Media | 
+* Buzau.NET | https://www.buzau.net
+* Jurnal de Buzau | https://www.jurnaldebuzau.ro
+* Campus Buzau | https://www.campusbuzau.ro/
 
 12. Caras-Severin
 
